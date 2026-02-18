@@ -21,6 +21,7 @@
 1. Create an API key
     
    `openssl rand -hex 32`
+   
    `1ecbc9f5a056d57e52f080be52638a95054ba10c7f583ad18e0a6a4d7f184542`
 
 2. Create a Deploy project
