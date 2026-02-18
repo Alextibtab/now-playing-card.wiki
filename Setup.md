@@ -38,11 +38,7 @@
 
    `deployctl env set API_KEY <your-secret> --project=tauon-now-playing`
 
-4. Deploy
-
-   `deno task deploy`
-
-5. Create a KV database
+4. Create a KV database
    
    In the Deno Deploy dashboard:
     - Open the project
@@ -50,7 +46,7 @@
     - Create a new KV database
     - Bind it to the project
 
-6. Run the local poller
+5. Run the local poller
    
    `API_KEY=<your-secret> DEPLOY_URL=https://<project>.deno.dev deno task poll`
 ---
