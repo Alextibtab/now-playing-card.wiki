@@ -51,10 +51,9 @@ It must match your `DEPLOY_URL` exactly, including `https://` and the
 > building the redirect URI. If you authorize against a local server, register
 > `http://127.0.0.1:8000/spotify/callback` (not `localhost`).
 
-> **TODO — image needed:** Screenshot of the Spotify app's **Redirect URIs**
-> field with `{DEPLOY_URL}/spotify/callback` registered. Delete this block and
-> paste your screenshot here (GitHub uploads it and inserts an `<img>` tag
-> automatically); set `width="800"`.
+<p align="center">
+<img width="720" alt="Spotify redirect urls" src="https://github.com/user-attachments/assets/e5ecc121-fdd3-456a-a523-9bb09dd7f3b3" />
+</p>
 
 ## Step 3 — Set the credentials on the server
 
