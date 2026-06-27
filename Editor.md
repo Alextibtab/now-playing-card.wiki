@@ -7,9 +7,9 @@ snippet when you are happy with it. Open it at:
 https://<app>.deno.net/editor
 ```
 
-> **TODO — image needed:** Screenshot of the full visual editor interface at
-> `/editor`. Delete this block and paste your screenshot here (GitHub uploads it
-> and inserts an `<img>` tag automatically); set `width="800"`.
+<p align="center">
+<img width="720" alt="Editor preview" src="https://github.com/user-attachments/assets/c305bed1-5f64-4511-962e-94930d8d4fb7" />
+</p>
 
 ## What you can do
 
