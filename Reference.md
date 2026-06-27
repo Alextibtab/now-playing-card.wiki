@@ -65,8 +65,7 @@ See **[Configure](Configure)** for the full table of SVG query parameters.
 | `fmt` | `deno task fmt` | Format code |
 
 > Deployment uses the [`deno deploy`](https://docs.deno.com/runtime/reference/cli/deploy/)
-> CLI or the Deno Deploy dashboard (see **[Setup](Setup)**) — there is no
-> `deno task deploy`.
+> CLI or the Deno Deploy dashboard — see **[Setup](Setup)**.
 
 ## Architecture
 
