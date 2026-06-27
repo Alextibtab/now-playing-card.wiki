@@ -27,7 +27,7 @@ shared secret is not required for this widget).
 <img width="720" alt="Last.fm API creation page" src="https://github.com/user-attachments/assets/c0ac9fc4-620a-4b7f-96f9-3d77fb6bf9de" />
 </p>
 
-> Already have an API account? Find your existing keys at
+> You can view your API key any time at
 > **[last.fm/api/accounts](https://www.last.fm/api/accounts)**.
 
 <p align="center">
