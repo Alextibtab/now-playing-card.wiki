@@ -1,8 +1,8 @@
 # Now Playing
 
-A minimalist "now playing" widget for GitHub READMEs. It renders the track you
+A "now playing" widget for GitHub READMEs. It renders the track you
 are currently listening to as a pure SVG, so it works inside any GitHub
-Markdown file (no JavaScript, no `foreignObject`).
+Markdown file
 
 <p align="center">
   <img src="https://now-playing.alextibtab.deno.net/tauon/now-playing.svg" alt="Now Playing Widget" />
