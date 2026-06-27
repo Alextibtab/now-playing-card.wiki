@@ -25,6 +25,12 @@ shared secret is not required for this widget).
 
 <p align="center">
 <img width="720" alt="Last.fm API creation page" src="https://github.com/user-attachments/assets/c0ac9fc4-620a-4b7f-96f9-3d77fb6bf9de" />
+</p>
+
+> Already have an API account? Find your existing keys at
+> **[last.fm/api/accounts](https://www.last.fm/api/accounts)**.
+
+<p align="center">
 <img width="720" alt="Last.fm API applications page" src="https://github.com/user-attachments/assets/06f966dc-ad36-431f-adbc-978a85f83ea7" />
 </p>
 ## Step 2 — Set the credentials on the server
