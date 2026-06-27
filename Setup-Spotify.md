@@ -20,7 +20,7 @@ Spotify API ← server (Deno Deploy, OAuth tokens in KV) → SVG
 
 ## Prerequisites
 
-- The server is deployed and you know its URL (your `DEPLOY_URL`).
+- The server is deployed and you know its URL.
 - Your `API_KEY` from the shared setup.
 - A [Spotify](https://www.spotify.com) **Premium** account.
 
