@@ -18,11 +18,52 @@ The server is shared by every source, so you only do part 1 a single time.
   source or for local development. Last.fm and Spotify need nothing on your
   machine.
 
-## Step 1 — Get the code
+## Step 1 — Deploy the app
 
-Either fork [now-playing-card](https://github.com/Alextibtab/now-playing-card)
-on GitHub, or use the one-click deploy button in the README to clone it straight
-into Deno Deploy.
+In Deno Deploy your deployment is an **app**. Create it one of two ways.
+
+### Option A — Deploy button (recommended)
+
+Use the **Deploy on Deno** button:
+
+[![Deploy on Deno](https://deno.com/button)](https://console.deno.com/new?clone=https://github.com/Alextibtab/now-playing-card)
+
+It uses Deno's [Deploy Button](https://docs.deno.com/deploy/reference/button/)
+flow: it clones the repo into your own GitHub account and sets it as the source
+for a new app — no manual fork or app creation needed. The app starts deploying
+immediately, but it will not fully work until you set the API key (Steps 2–3)
+and the KV database (Step 4) below.
+
+### Option B — CLI
+
+Prefer the terminal? Fork
+[now-playing-card](https://github.com/Alextibtab/now-playing-card), then create
+the app with the
+[`deno deploy`](https://docs.deno.com/runtime/reference/cli/deploy/) CLI. The
+interactive wizard walks you through org, app name, source, and build settings:
+
+```bash
+deno deploy create
+```
+
+Or create it non-interactively from your fork:
+
+```bash
+deno deploy create \
+  --org <org-name> \
+  --app now-playing \
+  --source github \
+  --owner <github-username> \
+  --repo now-playing-card \
+  --runtime-mode dynamic \
+  --entrypoint src/server.ts
+```
+
+To avoid passing `--org`/`--app` on every later command, set defaults once:
+
+```bash
+deno deploy switch --org <org-name> --app now-playing
+```
 
 ## Step 2 — Create an API key
 
@@ -38,38 +79,7 @@ Keep the output somewhere safe — you will set it on the server and reuse it in
 the Tauon poller. **Never commit it to git.** The repository's `.env` is already
 git-ignored; use `.env.example` as a template.
 
-## Step 3 — Create the app
-
-In Deno Deploy, your deployment is an **app**. Create one with the
-[`deno deploy`](https://docs.deno.com/runtime/reference/cli/deploy/) CLI. The
-interactive wizard walks you through org, app name, source, and build settings:
-
-```bash
-deno deploy create
-```
-
-Or create it non-interactively from your GitHub fork:
-
-```bash
-deno deploy create \
-  --org <org-name> \
-  --app now-playing \
-  --source github \
-  --owner <github-username> \
-  --repo now-playing-card \
-  --runtime-mode dynamic \
-  --entrypoint src/server.ts
-```
-
-You can also create it from the dashboard (the README's **Deploy on Deno**
-button). To avoid passing `--org`/`--app` on every later command, set defaults
-once:
-
-```bash
-deno deploy switch --org <org-name> --app now-playing
-```
-
-## Step 4 — Set the API key
+## Step 3 — Set the API key
 
 Add the secret from Step 2 as an environment variable. Mark it `--secret` so it
 is hidden in the dashboard and CLI output:
@@ -86,7 +96,7 @@ rarely need it.
 <img width="720" alt="Deno deploy env variables" src="https://github.com/user-attachments/assets/0fca2adc-1a3e-4634-81fb-df52f53da423" />
 </p>
 
-## Step 5 — Provision a KV database and assign it
+## Step 4 — Provision a KV database and assign it
 
 The server stores Tauon updates and Spotify tokens in
 [Deno KV](https://docs.deno.com/deploy/kv/manual/). Databases are provisioned at
@@ -108,7 +118,7 @@ the `--unstable-kv` flag (already included in `deno task dev`).
 <img width="720" alt="Deno deploy database" src="https://github.com/user-attachments/assets/8c549ff3-08c8-4768-8227-e1246e9ba2c4" />
 </p>
 
-## Step 6 — Verify the server
+## Step 5 — Verify the server
 
 Open your deployed URL in a browser:
 
