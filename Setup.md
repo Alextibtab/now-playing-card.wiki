@@ -85,6 +85,10 @@ In the Deno Deploy dashboard:
 KV is built in on Deno Deploy. For local development, KV needs the
 `--unstable-kv` flag (already included in `deno task dev`).
 
+<p align="center">
+<img width="720" alt="Deno deploy database" src="https://github.com/user-attachments/assets/8c549ff3-08c8-4768-8227-e1246e9ba2c4" />
+</p>
+
 ## Step 6 — Verify the server
 
 Open your deployed URL in a browser:
