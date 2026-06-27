@@ -68,12 +68,8 @@ You can also set environment variables from the Deno Deploy dashboard under
 **Settings → Environment Variables**. The server also reads an optional `PORT`
 (defaults to `8000`); Deno Deploy sets this for you, so you rarely need it.
 
-> **TODO — image needed:** Screenshot of the Deno Deploy dashboard
-> **Settings → Environment Variables** panel (redact the secret values).
-> Delete this block and paste your screenshot here (GitHub uploads it and
-> inserts an `<img>` tag automatically); set `width="800"`.
 <p align="center">
-<img width="720" alt="Deno deploy env variables" src="https://github.com/user-attachments/assets/ee73b12a-7a75-4181-a5f3-7b24c6c0f01b" />
+<img width="720" alt="Deno deploy env variables" src="https://github.com/user-attachments/assets/0fca2adc-1a3e-4634-81fb-df52f53da423" />
 </p>
 
 ## Step 5 — Create and bind a KV database
