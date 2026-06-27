@@ -72,6 +72,9 @@ You can also set environment variables from the Deno Deploy dashboard under
 > **Settings → Environment Variables** panel (redact the secret values).
 > Delete this block and paste your screenshot here (GitHub uploads it and
 > inserts an `<img>` tag automatically); set `width="800"`.
+<p align="center">
+<img width="720" alt="Deno deploy env variables" src="https://github.com/user-attachments/assets/ee73b12a-7a75-4181-a5f3-7b24c6c0f01b" />
+</p>
 
 ## Step 5 — Create and bind a KV database
 
