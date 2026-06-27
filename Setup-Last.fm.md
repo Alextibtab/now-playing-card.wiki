@@ -33,6 +33,7 @@ shared secret is not required for this widget).
 <p align="center">
 <img width="720" alt="Last.fm API applications page" src="https://github.com/user-attachments/assets/06f966dc-ad36-431f-adbc-978a85f83ea7" />
 </p>
+
 ## Step 2 — Set the credentials on the server
 
 The server reads two environment variables for Last.fm:
