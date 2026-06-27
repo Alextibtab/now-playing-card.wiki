@@ -27,7 +27,9 @@ shared secret is not required for this widget).
 > showing where the API key appears (redact the actual key). Delete this block
 > and paste your screenshot here (GitHub uploads it and inserts an `<img>` tag
 > automatically); set `width="800"`.
-
+<p align="center">
+  <img width="800" alt="Last.fm API creation page" src="https://github.com/user-attachments/assets/7d3beec3-38d8-466c-b3b7-b65ab3f82bf3" />
+</p>
 ## Step 2 — Set the credentials on the server
 
 The server reads two environment variables for Last.fm:
