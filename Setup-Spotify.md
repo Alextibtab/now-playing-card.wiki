@@ -85,11 +85,6 @@ You will be redirected to Spotify to approve access (scopes:
 approve, Spotify redirects back to `/spotify/callback`, and the server stores
 your tokens in KV.
 
-> **TODO — image needed:** Screenshot of the successful authorization /
-> callback confirmation screen after approving access. Delete this block and
-> paste your screenshot here (GitHub uploads it and inserts an `<img>` tag
-> automatically); set `width="800"`.
-
 <p align="center">
 <img width="720" alt="Spotify authorization" src="https://github.com/user-attachments/assets/03a4b462-6d00-47f5-86bd-e6966af35cbb" />
 </p>
