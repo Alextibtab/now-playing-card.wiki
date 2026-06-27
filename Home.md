@@ -25,8 +25,6 @@ or service you listen with.
 | **[Last.fm](Setup-Last.fm)** | Anyone who scrobbles to Last.fm | Nothing — server only | Easy |
 | **[Spotify](Setup-Spotify)** | Spotify listeners | Nothing — server only (one-time OAuth) | Medium |
 
-> **Tidal** is referenced in the code but is **not implemented yet**.
-
 ## Next steps
 
 1. **[Setup](Setup)** — deploy the server, then connect your source.

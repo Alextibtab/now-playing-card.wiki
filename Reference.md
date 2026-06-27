@@ -19,9 +19,6 @@ Consolidated reference for environment variables, endpoints, and project tasks.
 | `LOG_LEVEL` | server + poller | No | `info` | `debug`/`info`/`warn`/`error` |
 | `NO_COLOR` | server + poller | No | unset | Any value disables ANSI color in logs |
 
-> `TIDAL_CLIENT_ID` / `TIDAL_CLIENT_SECRET` appear as commented placeholders in
-> `.env.example`, but Tidal is **not implemented**.
-
 ## Endpoints
 
 `<source>` is one of `tauon`, `lastfm`, `spotify`.
