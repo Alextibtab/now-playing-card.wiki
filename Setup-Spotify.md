@@ -90,6 +90,10 @@ your tokens in KV.
 > paste your screenshot here (GitHub uploads it and inserts an `<img>` tag
 > automatically); set `width="800"`.
 
+<p align="center">
+<img width="720" alt="Spotify authorization" src="https://github.com/user-attachments/assets/03a4b462-6d00-47f5-86bd-e6966af35cbb" />
+</p>
+
 Tokens refresh automatically shortly before they expire, so this is a one-time
 step unless you revoke access.
 
