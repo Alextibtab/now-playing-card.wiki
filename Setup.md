@@ -38,52 +38,38 @@ Keep the output somewhere safe — you will set it on the server and reuse it in
 the Tauon poller. **Never commit it to git.** The repository's `.env` is already
 git-ignored; use `.env.example` as a template.
 
-## Step 3 — Create the Deploy project
+## Step 3 — Create the app
 
-Deploy from the dashboard (the README's **Deploy on Deno** button) or from the
-CLI. The CLI gives you an interactive wizard:
+In Deno Deploy, your deployment is an **app**. Create one from the dashboard
+(the README's **Deploy on Deno** button), pointing it at your fork of the repo.
 
-```bash
-deno deploy create
-```
+## Step 4 — Set the API key
 
-Or create it non-interactively:
+In your app's settings, add an environment variable named `API_KEY` with the
+secret you generated in Step 2.
 
-```bash
-deno deploy create \
-  --org <org-name> \
-  --app now-playing \
-  --source github \
-  --owner <github-username> \
-  --repo now-playing-card
-```
-
-## Step 4 — Set the API key on Deploy
-
-```bash
-deployctl env set API_KEY <your-secret> --project=now-playing
-```
-
-You can also set environment variables from the Deno Deploy dashboard under
-**Settings → Environment Variables**. The server also reads an optional `PORT`
-(defaults to `8000`); Deno Deploy sets this for you, so you rarely need it.
+The server also reads an optional `PORT` (defaults to `8000`); Deno Deploy sets
+this for you, so you rarely need it.
 
 <p align="center">
 <img width="720" alt="Deno deploy env variables" src="https://github.com/user-attachments/assets/0fca2adc-1a3e-4634-81fb-df52f53da423" />
 </p>
 
-## Step 5 — Create and bind a KV database
+## Step 5 — Provision a KV database and link it
 
-The server stores Tauon updates and Spotify tokens in [Deno KV](https://docs.deno.com/deploy/kv/manual/).
-In the Deno Deploy dashboard:
+The server stores Tauon updates and Spotify tokens in
+[Deno KV](https://docs.deno.com/deploy/kv/manual/). Databases are provisioned at
+the **organization** level, then linked to an app.
 
-1. Open the project.
-2. Go to **KV**.
-3. Create a new KV database.
-4. Bind it to the project.
+1. Go to your organization's databases page
+   (`console.deno.com/<org>/~/databases`).
+2. Provision a new **KV** database.
+3. Open your app's **Databases** page
+   (`console.deno.com/<org>/<app>/databases`).
+4. Link the KV database to the app.
 
-KV is built in on Deno Deploy. For local development, KV needs the
-`--unstable-kv` flag (already included in `deno task dev`).
+For local development, KV needs the `--unstable-kv` flag (already included in
+`deno task dev`).
 
 <p align="center">
 <img width="720" alt="Deno deploy database" src="https://github.com/user-attachments/assets/8c549ff3-08c8-4768-8227-e1246e9ba2c4" />
@@ -94,7 +80,7 @@ KV is built in on Deno Deploy. For local development, KV needs the
 Open your deployed URL in a browser:
 
 ```
-https://<project>.deno.net/
+https://<app>.deno.net/
 ```
 
 You should see a JSON listing of the available sources and utility endpoints. If

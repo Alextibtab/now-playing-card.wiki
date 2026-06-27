@@ -4,7 +4,7 @@ The visual editor lets you design your widget in the browser and copy the embed
 snippet when you are happy with it. Open it at:
 
 ```
-https://<project>.deno.net/editor
+https://<app>.deno.net/editor
 ```
 
 > **TODO — image needed:** Screenshot of the full visual editor interface at

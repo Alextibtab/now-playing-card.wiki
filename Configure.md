@@ -4,7 +4,7 @@ Once a source is working, you customize the widget by adding query parameters to
 the SVG URL. The base URL is:
 
 ```
-https://<project>.deno.net/<source>/now-playing.svg
+https://<app>.deno.net/<source>/now-playing.svg
 ```
 
 where `<source>` is `tauon`, `lastfm`, or `spotify`.
@@ -14,13 +14,13 @@ where `<source>` is `tauon`, `lastfm`, or `spotify`.
 **Markdown:**
 
 ```markdown
-![Now Playing](https://<project>.deno.net/tauon/now-playing.svg)
+![Now Playing](https://<app>.deno.net/tauon/now-playing.svg)
 ```
 
 **HTML:**
 
 ```html
-<img src="https://<project>.deno.net/tauon/now-playing.svg" alt="Now Playing" width="800" />
+<img src="https://<app>.deno.net/tauon/now-playing.svg" alt="Now Playing" width="800" />
 ```
 
 > Prefer building these visually? The **[Editor](Editor)** generates the URL and
@@ -88,7 +88,7 @@ and `particles`. To compare all four side by side for a source, open its preview
 page:
 
 ```
-https://<project>.deno.net/<source>/preview
+https://<app>.deno.net/<source>/preview
 ```
 
 ## Tips

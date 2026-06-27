@@ -5,7 +5,7 @@ layout, and visualisation. Apply one by adding `?theme=<name>` to the widget
 URL:
 
 ```
-https://<project>.deno.net/tauon/now-playing.svg?theme=dracula
+https://<app>.deno.net/tauon/now-playing.svg?theme=dracula
 ```
 
 Any other [query parameters](Configure) you add are applied **on top** of the
@@ -47,8 +47,8 @@ theme.
 You can fetch a theme's full configuration as JSON:
 
 ```
-https://<project>.deno.net/api/themes          # list of all themes
-https://<project>.deno.net/api/themes/<name>   # one theme's config
+https://<app>.deno.net/api/themes          # list of all themes
+https://<app>.deno.net/api/themes/<name>   # one theme's config
 ```
 
 ## The default theme

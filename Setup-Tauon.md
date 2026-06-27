@@ -56,7 +56,7 @@ inline.
 From the project directory:
 
 ```bash
-API_KEY=<your-secret> DEPLOY_URL=https://<project>.deno.net deno task tauon
+API_KEY=<your-secret> DEPLOY_URL=https://<app>.deno.net deno task tauon
 ```
 
 On start it prints a banner, polls immediately, then polls every
@@ -72,13 +72,13 @@ actually changes, and it caches album art per album to avoid refetching.
 With music playing in Tauon, check the debug endpoint:
 
 ```
-https://<project>.deno.net/tauon/api/now-playing
+https://<app>.deno.net/tauon/api/now-playing
 ```
 
 It should return JSON for your current track. Then open the widget:
 
 ```
-https://<project>.deno.net/tauon/now-playing.svg
+https://<app>.deno.net/tauon/now-playing.svg
 ```
 
 ## Step 5 — Embed it
@@ -86,7 +86,7 @@ https://<project>.deno.net/tauon/now-playing.svg
 Add the SVG to any Markdown file:
 
 ```markdown
-![Now Playing](https://<project>.deno.net/tauon/now-playing.svg)
+![Now Playing](https://<app>.deno.net/tauon/now-playing.svg)
 ```
 
 See **[Configure](Configure)** for layout, theme, font, and color options.

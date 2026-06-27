@@ -37,7 +37,7 @@ This is the step people get wrong most often. In your Spotify app settings, add
 this **exact** Redirect URI:
 
 ```
-https://<project>.deno.net/spotify/callback
+https://<app>.deno.net/spotify/callback
 ```
 
 It must match your `DEPLOY_URL` exactly, including `https://` and the
@@ -60,17 +60,16 @@ It must match your `DEPLOY_URL` exactly, including `https://` and the
 | `SPOTIFY_CLIENT_SECRET` | **Yes** | Client Secret from Step 1 |
 | `API_KEY` | **Yes** | Gates the authorization link (from shared setup) |
 
-```bash
-deployctl env set SPOTIFY_CLIENT_ID <client-id> --project=now-playing
-deployctl env set SPOTIFY_CLIENT_SECRET <client-secret> --project=now-playing
-```
+Add `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` as environment variables in
+your app's settings in Deno Deploy. (`API_KEY` was set during the shared
+**[Setup](Setup)**.)
 
 ## Step 4 — Authorize (one time)
 
 Visit this URL in your browser, replacing `<your-secret>` with your `API_KEY`:
 
 ```
-https://<project>.deno.net/spotify/auth?key=<your-secret>
+https://<app>.deno.net/spotify/auth?key=<your-secret>
 ```
 
 You will be redirected to Spotify to approve access (scopes:
@@ -89,7 +88,7 @@ step unless you revoke access.
 ## Step 5 — Verify
 
 ```
-https://<project>.deno.net/spotify/now-playing.svg
+https://<app>.deno.net/spotify/now-playing.svg
 ```
 
 The widget shows your currently playing track (tracks **and** podcast episodes
@@ -97,13 +96,13 @@ are supported), or your most recently played track when nothing is playing. The
 debug endpoint:
 
 ```
-https://<project>.deno.net/spotify/api/now-playing
+https://<app>.deno.net/spotify/api/now-playing
 ```
 
 ## Step 6 — Embed it
 
 ```markdown
-![Now Playing](https://<project>.deno.net/spotify/now-playing.svg)
+![Now Playing](https://<app>.deno.net/spotify/now-playing.svg)
 ```
 
 See **[Configure](Configure)** for customization options.

@@ -3,9 +3,9 @@
 ## The widget is blank or shows nothing
 
 - **Check the source is configured.** Open the debug endpoint for your source:
-  `https://<project>.deno.net/<source>/api/now-playing`. If it returns null or an
+  `https://<app>.deno.net/<source>/api/now-playing`. If it returns null or an
   error, the source is not set up correctly — revisit its setup page.
-- **Check the server is up.** Open `https://<project>.deno.net/` — you should see
+- **Check the server is up.** Open `https://<app>.deno.net/` — you should see
   a JSON listing of sources.
 - **Check KV is bound.** Tauon updates and Spotify tokens are stored in Deno KV.
   If you skipped creating/binding the KV database, see **[Setup](Setup)** Step 5.

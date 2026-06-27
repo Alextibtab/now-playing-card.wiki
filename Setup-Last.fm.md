@@ -43,13 +43,12 @@ The server reads two environment variables for Last.fm:
 | `LASTFM_API_KEY` | **Yes** | The API key from Step 1 |
 | `LASTFM_USERNAME` | **Yes** | The Last.fm username to display |
 
-Set them with `deployctl` (or in the dashboard under **Settings → Environment
-Variables**):
+Add both as environment variables in your app's settings in Deno Deploy:
 
-```bash
-deployctl env set LASTFM_API_KEY <your-api-key> --project=now-playing
-deployctl env set LASTFM_USERNAME <your-username> --project=now-playing
-```
+| Variable | Value |
+|----------|-------|
+| `LASTFM_API_KEY` | your API key from Step 1 |
+| `LASTFM_USERNAME` | your Last.fm username |
 
 If either is missing, the server logs `LastFM credentials not configured` and
 the Last.fm widget renders nothing.
@@ -59,20 +58,20 @@ the Last.fm widget renders nothing.
 Open the widget:
 
 ```
-https://<project>.deno.net/lastfm/now-playing.svg
+https://<app>.deno.net/lastfm/now-playing.svg
 ```
 
 While you are playing something the status shows **playing**; otherwise it shows
 your **last-played** track. The debug endpoint returns the raw JSON:
 
 ```
-https://<project>.deno.net/lastfm/api/now-playing
+https://<app>.deno.net/lastfm/api/now-playing
 ```
 
 ## Step 4 — Embed it
 
 ```markdown
-![Now Playing](https://<project>.deno.net/lastfm/now-playing.svg)
+![Now Playing](https://<app>.deno.net/lastfm/now-playing.svg)
 ```
 
 See **[Configure](Configure)** for customization options.
