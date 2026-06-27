@@ -13,11 +13,16 @@ Spotify API ← server (Deno Deploy, OAuth tokens in KV) → SVG
 > `API_KEY`) before this page. Spotify uses `API_KEY` to gate the one-time
 > authorization link.
 
+> **A Spotify Premium account is required.** Following Spotify's
+> [February 2026 developer access and platform security changes](https://developer.spotify.com/blog/2026-02-06-update-on-developer-access-and-platform-security),
+> the playback endpoints this widget relies on are only available to Premium
+> accounts. Free accounts will not work.
+
 ## Prerequisites
 
 - The server is deployed and you know its URL (your `DEPLOY_URL`).
 - Your `API_KEY` from the shared setup.
-- A [Spotify](https://www.spotify.com) account.
+- A [Spotify](https://www.spotify.com) **Premium** account.
 
 ## Step 1 — Create a Spotify app
 

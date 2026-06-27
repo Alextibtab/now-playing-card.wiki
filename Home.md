@@ -23,7 +23,7 @@ or service you listen with.
 |--------|----------|--------------|------------|
 | **[Tauon](Setup-Tauon)** | [Tauon Music Player](https://github.com/Taiko2k/Tauon) on your desktop | A small local poller process | Medium |
 | **[Last.fm](Setup-Last.fm)** | Anyone who scrobbles to Last.fm | Nothing — server only | Easy |
-| **[Spotify](Setup-Spotify)** | Spotify listeners | Nothing — server only (one-time OAuth) | Medium |
+| **[Spotify](Setup-Spotify)** | Spotify **Premium** listeners | Nothing — server only (one-time OAuth) | Medium |
 
 ## Next steps
 
