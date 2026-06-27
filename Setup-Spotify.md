@@ -31,10 +31,9 @@ Spotify API ← server (Deno Deploy, OAuth tokens in KV) → SVG
 2. Create a new app.
 3. Note the **Client ID** and **Client Secret**.
 
-> **TODO — image needed:** Screenshot of the Spotify Developer Dashboard app
-> settings showing the Client ID and Client Secret (redact the secret). Delete
-> this block and paste your screenshot here (GitHub uploads it and inserts an
-> `<img>` tag automatically); set `width="800"`.
+<p align="center">
+<img width="720" alt="Spotify client id and secret" src="https://github.com/user-attachments/assets/e80c8ba6-c99f-4ae9-a097-f90baaa914c4" />
+</p>
 
 ## Step 2 — Register the redirect URI
 
