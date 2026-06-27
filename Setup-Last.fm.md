@@ -28,7 +28,7 @@ shared secret is not required for this widget).
 > and paste your screenshot here (GitHub uploads it and inserts an `<img>` tag
 > automatically); set `width="800"`.
 <p align="center">
-  <img width="800" alt="Last.fm API creation page" src="https://github.com/user-attachments/assets/7d3beec3-38d8-466c-b3b7-b65ab3f82bf3" />
+<img width="720" alt="Last.fm API creation page" src="https://github.com/user-attachments/assets/c0ac9fc4-620a-4b7f-96f9-3d77fb6bf9de" />
 </p>
 ## Step 2 — Set the credentials on the server
 
