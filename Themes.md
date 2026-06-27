@@ -27,15 +27,22 @@ theme.
 
 ### Gallery
 
-> ![Default theme](TODO-theme-default.png)
-> ![Catppuccin Mocha](TODO-theme-catppuccin_mocha.png)
-> ![Catppuccin Latte](TODO-theme-catppuccin_latte.png)
-> ![Gruvbox Dark](TODO-theme-gruvbox_dark.png)
-> ![Gruvbox Light](TODO-theme-gruvbox_light.png)
-> ![Dracula](TODO-theme-dracula.png)
-> ![Nord](TODO-theme-nord.png)
-> ![Tokyo Night](TODO-theme-tokyo_night.png)
-> ![Rosé Pine](TODO-theme-rose_pine.png)
+> **TODO — images needed:** Capture one widget screenshot per theme (open each
+> at `https://<project>.deno.net/tauon/now-playing.svg?theme=<name>`). Save each
+> with the filename below, then replace the matching line in the list under this
+> callout with the embed line shown.
+>
+> | Theme | Save screenshot as | Then add this line |
+> |-------|--------------------|--------------------|
+> | Default | `theme-default.png` | `![Default theme](theme-default.png)` |
+> | Catppuccin Mocha | `theme-catppuccin_mocha.png` | `![Catppuccin Mocha](theme-catppuccin_mocha.png)` |
+> | Catppuccin Latte | `theme-catppuccin_latte.png` | `![Catppuccin Latte](theme-catppuccin_latte.png)` |
+> | Gruvbox Dark | `theme-gruvbox_dark.png` | `![Gruvbox Dark](theme-gruvbox_dark.png)` |
+> | Gruvbox Light | `theme-gruvbox_light.png` | `![Gruvbox Light](theme-gruvbox_light.png)` |
+> | Dracula | `theme-dracula.png` | `![Dracula](theme-dracula.png)` |
+> | Nord | `theme-nord.png` | `![Nord](theme-nord.png)` |
+> | Tokyo Night | `theme-tokyo_night.png` | `![Tokyo Night](theme-tokyo_night.png)` |
+> | Rosé Pine | `theme-rose_pine.png` | `![Rosé Pine](theme-rose_pine.png)` |
 
 You can fetch a theme's full configuration as JSON:
 

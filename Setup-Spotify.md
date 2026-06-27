@@ -26,7 +26,10 @@ Spotify API ← server (Deno Deploy, OAuth tokens in KV) → SVG
 2. Create a new app.
 3. Note the **Client ID** and **Client Secret**.
 
-> ![Spotify Developer Dashboard — app settings with Client ID/Secret](TODO-spotify-app-settings.png)
+> **TODO — image needed:** Screenshot of the Spotify Developer Dashboard app
+> settings showing the Client ID and Client Secret (redact the secret). Save as
+> `spotify-app-settings.png`, then replace this block with:
+> `![Spotify app settings](spotify-app-settings.png)`
 
 ## Step 2 — Register the redirect URI
 
@@ -44,7 +47,10 @@ It must match your `DEPLOY_URL` exactly, including `https://` and the
 > building the redirect URI. If you authorize against a local server, register
 > `http://127.0.0.1:8000/spotify/callback` (not `localhost`).
 
-> ![Spotify app — Redirect URIs field with the callback registered](TODO-spotify-redirect-uri.png)
+> **TODO — image needed:** Screenshot of the Spotify app's **Redirect URIs**
+> field with `{DEPLOY_URL}/spotify/callback` registered. Save as
+> `spotify-redirect-uri.png`, then replace this block with:
+> `![Spotify redirect URI](spotify-redirect-uri.png)`
 
 ## Step 3 — Set the credentials on the server
 
@@ -72,7 +78,10 @@ You will be redirected to Spotify to approve access (scopes:
 approve, Spotify redirects back to `/spotify/callback`, and the server stores
 your tokens in KV.
 
-> ![Spotify — successful authorization / callback confirmation](TODO-spotify-authorized.png)
+> **TODO — image needed:** Screenshot of the successful authorization /
+> callback confirmation screen after approving access. Save as
+> `spotify-authorized.png`, then replace this block with:
+> `![Spotify authorized](spotify-authorized.png)`
 
 Tokens refresh automatically shortly before they expire, so this is a one-time
 step unless you revoke access.

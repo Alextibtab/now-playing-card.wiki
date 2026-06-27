@@ -25,7 +25,9 @@ Tauon (localhost:7814) → poller (deno task tauon) → server (Deno Deploy) →
 The poller reads from Tauon's web API, which listens on `http://localhost:7814`
 by default. Enable it in Tauon's settings.
 
-> ![Tauon settings — where to enable the HTTP/web API](TODO-tauon-enable-api.png)
+> **TODO — image needed:** Screenshot of Tauon's settings showing where to
+> enable the HTTP/web API. Save as `tauon-enable-api.png`, then replace this
+> block with: `![Enable Tauon's HTTP API](tauon-enable-api.png)`
 
 Verify it is running:
 

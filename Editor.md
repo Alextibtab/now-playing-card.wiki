@@ -7,7 +7,9 @@ snippet when you are happy with it. Open it at:
 https://<project>.deno.net/editor
 ```
 
-> ![The visual editor — full interface](TODO-editor-overview.png)
+> **TODO — image needed:** Screenshot of the full visual editor interface at
+> `/editor`. Save as `editor-overview.png`, then replace this block with:
+> `![The visual editor](editor-overview.png)`
 
 ## What you can do
 
@@ -32,7 +34,9 @@ The editor produces two kinds of output:
    the exported file to `themes/<name>.json` (and `themes/registry.ts`) and
    redeploy — see **[Themes](Themes)**.
 
-> ![Editor — embed snippet and Export Theme controls](TODO-editor-export.png)
+> **TODO — image needed:** Screenshot of the editor's embed snippet output and
+> the **Export Theme** control. Save as `editor-export.png`, then replace this
+> block with: `![Editor export controls](editor-export.png)`
 
 ## When to use the URL vs. a theme file
 

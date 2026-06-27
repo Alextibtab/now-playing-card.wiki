@@ -23,7 +23,10 @@ Go to **[last.fm/api/account/create](https://www.last.fm/api/account/create)**
 and create an API account. You only need the **API key** it gives you (the
 shared secret is not required for this widget).
 
-> ![Last.fm — API account creation page showing the API key](TODO-lastfm-api-key.png)
+> **TODO — image needed:** Screenshot of the Last.fm API account creation page
+> showing where the API key appears (redact the actual key). Save as
+> `lastfm-api-key.png`, then replace this block with:
+> `![Last.fm API key](lastfm-api-key.png)`
 
 ## Step 2 — Set the credentials on the server
 
