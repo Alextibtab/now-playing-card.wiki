@@ -26,8 +26,8 @@ The poller reads from Tauon's web API, which listens on `http://localhost:7814`
 by default. Enable it in Tauon's settings.
 
 > **TODO — image needed:** Screenshot of Tauon's settings showing where to
-> enable the HTTP/web API. Save as `tauon-enable-api.png`, then replace this
-> block with: `![Enable Tauon's HTTP API](tauon-enable-api.png)`
+> enable the HTTP/web API. Delete this block and paste your screenshot here
+> (GitHub uploads it and inserts an `<img>` tag automatically); set `width="800"`.
 
 Verify it is running:
 

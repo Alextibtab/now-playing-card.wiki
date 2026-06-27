@@ -27,22 +27,22 @@ theme.
 
 ### Gallery
 
-> **TODO — images needed:** Capture one widget screenshot per theme (open each
-> at `https://<project>.deno.net/tauon/now-playing.svg?theme=<name>`). Save each
-> with the filename below, then replace the matching line in the list under this
-> callout with the embed line shown.
+> **TODO — images needed:** Capture one widget screenshot per theme by opening
+> each URL below, then paste the screenshots here. Pasting into the GitHub
+> editor uploads each image and inserts an `<img>` tag automatically; set
+> `width="800"` on each. Delete this callout once all nine are added.
 >
-> | Theme | Save screenshot as | Then add this line |
-> |-------|--------------------|--------------------|
-> | Default | `theme-default.png` | `![Default theme](theme-default.png)` |
-> | Catppuccin Mocha | `theme-catppuccin_mocha.png` | `![Catppuccin Mocha](theme-catppuccin_mocha.png)` |
-> | Catppuccin Latte | `theme-catppuccin_latte.png` | `![Catppuccin Latte](theme-catppuccin_latte.png)` |
-> | Gruvbox Dark | `theme-gruvbox_dark.png` | `![Gruvbox Dark](theme-gruvbox_dark.png)` |
-> | Gruvbox Light | `theme-gruvbox_light.png` | `![Gruvbox Light](theme-gruvbox_light.png)` |
-> | Dracula | `theme-dracula.png` | `![Dracula](theme-dracula.png)` |
-> | Nord | `theme-nord.png` | `![Nord](theme-nord.png)` |
-> | Tokyo Night | `theme-tokyo_night.png` | `![Tokyo Night](theme-tokyo_night.png)` |
-> | Rosé Pine | `theme-rose_pine.png` | `![Rosé Pine](theme-rose_pine.png)` |
+> | Theme | Open this URL to capture |
+> |-------|--------------------------|
+> | Default | `.../tauon/now-playing.svg?theme=default` |
+> | Catppuccin Mocha | `.../tauon/now-playing.svg?theme=catppuccin_mocha` |
+> | Catppuccin Latte | `.../tauon/now-playing.svg?theme=catppuccin_latte` |
+> | Gruvbox Dark | `.../tauon/now-playing.svg?theme=gruvbox_dark` |
+> | Gruvbox Light | `.../tauon/now-playing.svg?theme=gruvbox_light` |
+> | Dracula | `.../tauon/now-playing.svg?theme=dracula` |
+> | Nord | `.../tauon/now-playing.svg?theme=nord` |
+> | Tokyo Night | `.../tauon/now-playing.svg?theme=tokyo_night` |
+> | Rosé Pine | `.../tauon/now-playing.svg?theme=rose_pine` |
 
 You can fetch a theme's full configuration as JSON:
 

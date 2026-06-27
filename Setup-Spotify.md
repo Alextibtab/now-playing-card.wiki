@@ -27,9 +27,9 @@ Spotify API ← server (Deno Deploy, OAuth tokens in KV) → SVG
 3. Note the **Client ID** and **Client Secret**.
 
 > **TODO — image needed:** Screenshot of the Spotify Developer Dashboard app
-> settings showing the Client ID and Client Secret (redact the secret). Save as
-> `spotify-app-settings.png`, then replace this block with:
-> `![Spotify app settings](spotify-app-settings.png)`
+> settings showing the Client ID and Client Secret (redact the secret). Delete
+> this block and paste your screenshot here (GitHub uploads it and inserts an
+> `<img>` tag automatically); set `width="800"`.
 
 ## Step 2 — Register the redirect URI
 
@@ -48,9 +48,9 @@ It must match your `DEPLOY_URL` exactly, including `https://` and the
 > `http://127.0.0.1:8000/spotify/callback` (not `localhost`).
 
 > **TODO — image needed:** Screenshot of the Spotify app's **Redirect URIs**
-> field with `{DEPLOY_URL}/spotify/callback` registered. Save as
-> `spotify-redirect-uri.png`, then replace this block with:
-> `![Spotify redirect URI](spotify-redirect-uri.png)`
+> field with `{DEPLOY_URL}/spotify/callback` registered. Delete this block and
+> paste your screenshot here (GitHub uploads it and inserts an `<img>` tag
+> automatically); set `width="800"`.
 
 ## Step 3 — Set the credentials on the server
 
@@ -79,9 +79,9 @@ approve, Spotify redirects back to `/spotify/callback`, and the server stores
 your tokens in KV.
 
 > **TODO — image needed:** Screenshot of the successful authorization /
-> callback confirmation screen after approving access. Save as
-> `spotify-authorized.png`, then replace this block with:
-> `![Spotify authorized](spotify-authorized.png)`
+> callback confirmation screen after approving access. Delete this block and
+> paste your screenshot here (GitHub uploads it and inserts an `<img>` tag
+> automatically); set `width="800"`.
 
 Tokens refresh automatically shortly before they expire, so this is a one-time
 step unless you revoke access.

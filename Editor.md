@@ -8,8 +8,8 @@ https://<project>.deno.net/editor
 ```
 
 > **TODO — image needed:** Screenshot of the full visual editor interface at
-> `/editor`. Save as `editor-overview.png`, then replace this block with:
-> `![The visual editor](editor-overview.png)`
+> `/editor`. Delete this block and paste your screenshot here (GitHub uploads it
+> and inserts an `<img>` tag automatically); set `width="800"`.
 
 ## What you can do
 
@@ -35,8 +35,8 @@ The editor produces two kinds of output:
    redeploy — see **[Themes](Themes)**.
 
 > **TODO — image needed:** Screenshot of the editor's embed snippet output and
-> the **Export Theme** control. Save as `editor-export.png`, then replace this
-> block with: `![Editor export controls](editor-export.png)`
+> the **Export Theme** control. Delete this block and paste your screenshot here
+> (GitHub uploads it and inserts an `<img>` tag automatically); set `width="800"`.
 
 ## When to use the URL vs. a theme file
 
