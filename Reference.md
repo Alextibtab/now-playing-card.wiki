@@ -64,8 +64,9 @@ See **[Configure](Configure)** for the full table of SVG query parameters.
 | `test` | `deno task test` | Run tests |
 | `fmt` | `deno task fmt` | Format code |
 
-> Deployment is done through the Deno Deploy dashboard (see **[Setup](Setup)**)
-> — there is no `deno task deploy`.
+> Deployment uses the [`deno deploy`](https://docs.deno.com/runtime/reference/cli/deploy/)
+> CLI or the Deno Deploy dashboard (see **[Setup](Setup)**) — there is no
+> `deno task deploy`.
 
 ## Architecture
 

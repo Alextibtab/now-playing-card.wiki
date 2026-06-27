@@ -60,9 +60,14 @@ It must match your `DEPLOY_URL` exactly, including `https://` and the
 | `SPOTIFY_CLIENT_SECRET` | **Yes** | Client Secret from Step 1 |
 | `API_KEY` | **Yes** | Gates the authorization link (from shared setup) |
 
-Add `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` as environment variables in
-your app's settings in Deno Deploy. (`API_KEY` was set during the shared
-**[Setup](Setup)**.)
+Add the two Spotify variables with the `deno deploy` CLI (or from the app's
+settings in the dashboard). `API_KEY` was already set during the shared
+**[Setup](Setup)**.
+
+```bash
+deno deploy env add SPOTIFY_CLIENT_ID <client-id> --secret
+deno deploy env add SPOTIFY_CLIENT_SECRET <client-secret> --secret
+```
 
 ## Step 4 — Authorize (one time)
 

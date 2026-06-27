@@ -43,12 +43,13 @@ The server reads two environment variables for Last.fm:
 | `LASTFM_API_KEY` | **Yes** | The API key from Step 1 |
 | `LASTFM_USERNAME` | **Yes** | The Last.fm username to display |
 
-Add both as environment variables in your app's settings in Deno Deploy:
+Add them with the `deno deploy` CLI (or from the app's settings in the
+dashboard):
 
-| Variable | Value |
-|----------|-------|
-| `LASTFM_API_KEY` | your API key from Step 1 |
-| `LASTFM_USERNAME` | your Last.fm username |
+```bash
+deno deploy env add LASTFM_API_KEY <your-api-key> --secret
+deno deploy env add LASTFM_USERNAME <your-username>
+```
 
 If either is missing, the server logs `LastFM credentials not configured` and
 the Last.fm widget renders nothing.

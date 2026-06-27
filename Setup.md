@@ -40,36 +40,69 @@ git-ignored; use `.env.example` as a template.
 
 ## Step 3 — Create the app
 
-In Deno Deploy, your deployment is an **app**. Create one from the dashboard
-(the README's **Deploy on Deno** button), pointing it at your fork of the repo.
+In Deno Deploy, your deployment is an **app**. Create one with the
+[`deno deploy`](https://docs.deno.com/runtime/reference/cli/deploy/) CLI. The
+interactive wizard walks you through org, app name, source, and build settings:
+
+```bash
+deno deploy create
+```
+
+Or create it non-interactively from your GitHub fork:
+
+```bash
+deno deploy create \
+  --org <org-name> \
+  --app now-playing \
+  --source github \
+  --owner <github-username> \
+  --repo now-playing-card \
+  --runtime-mode dynamic \
+  --entrypoint src/server.ts
+```
+
+You can also create it from the dashboard (the README's **Deploy on Deno**
+button). To avoid passing `--org`/`--app` on every later command, set defaults
+once:
+
+```bash
+deno deploy switch --org <org-name> --app now-playing
+```
 
 ## Step 4 — Set the API key
 
-In your app's settings, add an environment variable named `API_KEY` with the
-secret you generated in Step 2.
+Add the secret from Step 2 as an environment variable. Mark it `--secret` so it
+is hidden in the dashboard and CLI output:
 
-The server also reads an optional `PORT` (defaults to `8000`); Deno Deploy sets
-this for you, so you rarely need it.
+```bash
+deno deploy env add API_KEY <your-secret> --secret
+```
+
+You can also add it from the app's settings in the dashboard. The server reads
+an optional `PORT` (defaults to `8000`); Deno Deploy sets this for you, so you
+rarely need it.
 
 <p align="center">
 <img width="720" alt="Deno deploy env variables" src="https://github.com/user-attachments/assets/0fca2adc-1a3e-4634-81fb-df52f53da423" />
 </p>
 
-## Step 5 — Provision a KV database and link it
+## Step 5 — Provision a KV database and assign it
 
 The server stores Tauon updates and Spotify tokens in
 [Deno KV](https://docs.deno.com/deploy/kv/manual/). Databases are provisioned at
-the **organization** level, then linked to an app.
+the **organization** level, then assigned to an app:
 
-1. Go to your organization's databases page
-   (`console.deno.com/<org>/~/databases`).
-2. Provision a new **KV** database.
-3. Open your app's **Databases** page
-   (`console.deno.com/<org>/<app>/databases`).
-4. Link the KV database to the app.
+```bash
+# Provision a Deno KV database in your org
+deno deploy database provision now-playing-kv --kind denokv --org <org-name>
 
-For local development, KV needs the `--unstable-kv` flag (already included in
-`deno task dev`).
+# Assign it to your app
+deno deploy database assign now-playing-kv --app now-playing
+```
+
+You can do the same from the dashboard: provision at the org databases page,
+then assign it on the app's **Databases** page. For local development, KV needs
+the `--unstable-kv` flag (already included in `deno task dev`).
 
 <p align="center">
 <img width="720" alt="Deno deploy database" src="https://github.com/user-attachments/assets/8c549ff3-08c8-4768-8227-e1246e9ba2c4" />
