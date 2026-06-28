@@ -5,7 +5,9 @@ are currently listening to as a pure SVG, so it works inside any GitHub
 Markdown file
 
 <p align="center">
-  <img src="https://now-playing.alextibtab.deno.net/tauon/now-playing.svg" alt="Now Playing Widget" />
+  <a href="https://now-playing.alextibtab.deno.net/spotify/listen">
+    <img src="https://now-playing.alextibtab.deno.net/spotify/now-playing.svg" alt="Now Playing Widget" />
+  </a>
 </p>
 
 ## How it works
